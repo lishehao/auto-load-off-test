@@ -194,4 +194,4 @@ The code is open-sourced with the company's permission. Case study:
 
 ## License
 
-No license has been chosen yet.
+MIT. See [LICENSE](./LICENSE).
